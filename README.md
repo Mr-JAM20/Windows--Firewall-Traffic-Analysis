@@ -44,4 +44,6 @@ sudo nmap -Pn -F 192.168.0.105
 ## Key Takeaways
 1. **Firewalls Prevent Passive Fingerprinting:** A host with an inactive firewall leaks critical operating system information immediately, shortening the reconnaissance window for an external threat actor.
 2. **Dropping vs. Rejecting:** Firewalls favor a "drop" profile (Filtered) to intentionally exhaust scanner resources and timing queues, whereas a bare operating system utilizes "reject/reset" mechanics which allow scanning toolsets to map environments in under a second.
+## contact me on my email
+[Contact Me]ayesa.jam@gmail.com
 
