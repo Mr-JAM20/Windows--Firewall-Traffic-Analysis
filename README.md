@@ -46,4 +46,6 @@ sudo nmap -Pn -F 192.168.0.105
 2. **Dropping vs. Rejecting:** Firewalls favor a "drop" profile (Filtered) to intentionally exhaust scanner resources and timing queues, whereas a bare operating system utilizes "reject/reset" mechanics which allow scanning toolsets to map environments in under a second.
 ## contact me on my email
 [Contact Me]ayesa.jam@gmail.com
+[phone]0769964181
+[phone]0104312267
 
